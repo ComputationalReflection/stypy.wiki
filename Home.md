@@ -13,27 +13,31 @@
                 <li><a href="#Numpy">Usage of the Numpy library features</a></li>
             </ol>
 
-            <h3><a id="Model">Stypy model testing</a></h3>
-            <p>
+###             <h3><a id="Model">Stypy model testing</a></h3>
+
+<p>
                 Stypy works by generating a Python program from any Python program it processes. This new Python
                 program calculates the types of the original one. To do this, certain assumptions and concepts must
                 be implemented: Contexts for function calls, SSA algorithm to calculate possible types when dealing
                 with conditionals, dealing with data structures...This test block checks that these concepts are
                 correctly implemented and test them using direct calls to their methods, simulating the calls that
                 the code of the generated type-inference programs will do to them.
-            </p>
-            <h3><a id="Code">Stypy code generation testing</a></h3>
-            <p>
+</p>
+
+###            <h3><a id="Code">Stypy code generation testing</a></h3>
+
+<p>
                 One of the most important parts of Stypy is the ability to generate a new Python program from the ones
                 it processes. To achieve this, Stypy implements a Python 3-way code generator able to generate
                 type-inference code from any Python syntactic construction. This test group checks this code generator
                 by using small programs that use different Python constructs (calls, assignments, generators,...),
                 so we can check if the generated code correctly checks the different Python types used in
                 these constructs.
-            </p>
+</p>
 
-            <h3><a id="Programs">Programs</a></h3>
-            <p>
+###            <h3><a id="Programs">Programs</a></h3>
+
+<p>
                 This group is composed by applications that are created for a specific and realistic
                 purpose: perform scientific calculations, popular problem solving, data manipulation
                 and parsing, etc. These programs serve much different purposes and have different
@@ -41,8 +45,8 @@
                 in this group are not specifically designed as benchmarks, but as Python applications
                 that, independently of its size, were designed with a real purpose in mind. We used stypy to check
                 if the code of these programs has potential runtime errors.
-            </p>
-            <p>
+</p>
+<p>
                 To obtain programs that fit in this category we used the program collection provided
                 by the Shed Skin Python compiler distribution. Shed Skin (<a href="http://code.google.com/p/shedskin/">http://code.google.com/p/shedskin/</a>)
                 is an experimental compiler that can translate pure, but implicitly statically typed
@@ -51,12 +55,13 @@
                 we decided not to include it yet in our measurements. However, the example library
                 it provides (<a href="http://code.google.com/p/shedskin/downloads/list">http://code.google.com/p/shedskin/downloads/list
                 </a>) is excellent, and suits to our purposes.
-            </p>
-            <p>
+</p>
+<p>
                 The Shed Skin program collection is composed by a wide variety of programs of different
                 nature and authors. We adapted the majority of them to perform our measures. The
                 following table describes each one of the 52 programs we used:
-            </p>
+</p>
+
             <table>
                 <tbody><tr>
                     <th>Program
