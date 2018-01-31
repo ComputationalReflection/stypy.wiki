@@ -1,7 +1,6 @@
 <html>
 <head></head>
 <body>
-        <div id="projectdescription">
             <h2>Test suites</h2>
             <p>
                 This section describes the different test types we used to test stypy.
@@ -62,78 +61,42 @@
                 following table describes each one of the 52 programs we used:
 </p>
 
-            <table>
-                <tbody><tr>
-                    <th>Program
-                    </th>
-                    <th>Description
-                    </th>
-                    <th>Found Type Errors</th>
-                    <th>Found Type Warnings</th>
-                </tr>
-                <tr>
-                    <td>Adatron Support Vector Machine
-                    </td>
-                    <td>
-                        <p>
-                            An Adatron Support Vector Machine with polynomial kernel placed in the public domain
-                            by Stavros Korokithakis.
-                        </p>
-                    </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
-                    <td>Ambient Occlusion Renderer
-                    </td>
-                    <td>
-                        <p>
-                            This program is an ambient occlusion renderer written by Syoyo Fujita <a href="http://syoyo.wordpress.com/2009/01/26/ao-bench-is-evolving/">http://syoyo.wordpress.com/2009/01/26/ao-bench-is-evolving/ </a>
-                        </p>
-                    </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
-                    <td>Ant colony optimization
-                    </td>
-                    <td>
-                        <p>
-                            This program generates a random array of distances between cities, then uses Ant
-                            Colony Optimization to find a short path traversing all the cities the Travelling
-                            Salesman Problem. By Eric Rollins <a href="http://eric_rollins.home.mindspring.com/">http://eric_rollins.home.mindspring.com/ </a>
-                        </p>
-                    </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
-                    <td>Arithmetic compressor encoder and decoder
-                    </td>
-                    <td>
-                        <p>
-                            Arithmetic coding compressor and uncompressor for binary data by David MacKay <a href="http://www.inference.phy.cam.ac.uk/mackay/python/compress/">http://www.inference.phy.cam.ac.uk/mackay/python/compress/
-                            </a>
-                        </p>
-                    </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
-                    <td>Barnes-Hut
-                    </td>
-                    <td>
-                        <p>
-                            A Python implementation of the BH* Olden benchmark (<a href="http://www.irisa.fr/caps/people/truong/M2COct99/Benchmarks/Olden/">
-                                http://www.irisa.fr/caps/people/truong/M2COct99/Benchmarks/Olden/ </a>). It
-                            implements the Barnes-Hut benchmark that is described in: <em>A hierarchical o(N log
-                                N) force-calculation algorithm,</em>
-                        ; Barnes, J., Hut, P., Nature, 324:446-449, Dec. 1986
-                    </p></td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+
+###   <table>
+###                   <tbody><tr>
+###                       <th>Program</th>
+###                       <th>Description</th>
+###                       <th>Found Type Errors</th>
+###                       <th>Found Type Warnings</th>
+###                   </tr>
+###                   <tr><td>Adatron Support Vector Machine</td>
+###                       <td>
+###                           <p> An Adatron Support Vector Machine with polynomial kernel placed in the public domain                              by Stavros Korokithakis.</p>
+###                       </td>
+###                       <td></td>
+###                       <td></td>
+###                   </tr>
+###                   <tr><td>Ambient Occlusion Renderer</td>
+###                       <td><p>This program is an ambient occlusion renderer written by Syoyo Fujita <a href="http://syoyo.wordpress.com/2009/01/26/ao-bench-is-evolving/">http://syoyo.wordpress.com/2009/01/26/ao-bench-is-evolving/ </a></p></td>
+###                       <td></td>
+###                       <td></td>
+###                   </tr>
+###                   <tr><td>Ant colony optimization</td>
+###                       <td><p>This program generates a random array of distances between cities, then uses Ant                            Colony Optimization to find a short path traversing all the cities the Travelling Salesman Problem. By Eric Rollins <a href="http://eric_rollins.home.mindspring.com/">http://eric_rollins.home.mindspring.com/ </a></p></td>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr><td>Arithmetic compressor encoder and decoder</td>
+###                    <td><p>Arithmetic coding compressor and uncompressor for binary data by David MacKay <a href="http://www.inference.phy.cam.ac.uk/mackay/python/compress/">http://www.inference.phy.cam.ac.uk/mackay/python/compress/</a></p></td>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr><td>Barnes-Hut</td><td>
+###                        <p>A Python implementation of the BH* Olden benchmark (<a href="http://www.irisa.fr/caps/people/truong/M2COct99/Benchmarks/Olden/">http://www.irisa.fr/caps/people/truong/M2COct99/Benchmarks/Olden/ </a>). It implements the Barnes-Hut benchmark that is described in: <em>A hierarchical o(N log N) force-calculation algorithm,</em>; Barnes, J., Hut, P., Nature, 324:446-449, Dec. 1986</p></td>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Block compression
                     </td>
                     <td>
@@ -141,9 +104,9 @@
                             A Huffman block compression algorithm by David MacKay <a href="http://www.inference.phy.cam.ac.uk/mackay/python/compress/">http://www.inference.phy.cam.ac.uk/mackay/python/compress/ </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
                 <tr>
                     <td>Brainfuck interpreter
                     </td>
@@ -154,10 +117,10 @@
                             </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Chaosgame fractals
                     </td>
                     <td>
@@ -166,10 +129,10 @@
                             </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Chess
                     </td>
                     <td>
@@ -177,10 +140,10 @@
                             Simple chess like speed test program written in Python by Jyrki Alakuijala
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Color Patterns Shells
                     </td>
                     <td>
@@ -188,10 +151,10 @@
                             This program Models for the simulations of the color pattern on the shells of mollusks
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Connect four game
                     </td>
                     <td>
@@ -199,10 +162,10 @@
                             This program implements the connect four (also known as four-in-a-row) game <a href="http://users.softlab.ece.ntua.gr/~ttsiod/score4.html">http://users.softlab.ece.ntua.gr/~ttsiod/score4.html</a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Conway game of life
                     </td>
                     <td>
@@ -212,10 +175,10 @@
                             <a href="https://github.com/frafra">https://github.com/frafra</a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Dijkstra
                     </td>
                     <td>
@@ -224,10 +187,10 @@
                             <a href="http://gjcarneiro.blogspot.com.es/2007/01/dijkstra-in-python.html">http://gjcarneiro.blogspot.com.es/2007/01/dijkstra-in-python.html</a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Dijkstra Bidirectional
                     </td>
                     <td>
@@ -235,10 +198,10 @@
                             Bidirectional Dijkstra/search algorithm extracted from the NetworkX program (<a href="http://networkx.lanl.gov/">http://networkx.lanl.gov/)
                         </a></p><a href="http://networkx.lanl.gov/">
                     </a></td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Genetic algorithm
                     </td>
                     <td>
@@ -246,10 +209,10 @@
                             A genetic algorithm implementation
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Genetic algorithm 2
                     </td>
                     <td>
@@ -257,10 +220,10 @@
                             Another genetic algorithm implementation by Stavros Korokithakis
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Go
                     </td>
                     <td>
@@ -268,10 +231,10 @@
                             An implementation of the popular Go game by Mark Dufour <a href="https://sites.google.com/site/markdufour/home">https://sites.google.com/site/markdufour/home </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Hq2x filter
                     </td>
                     <td>
@@ -279,10 +242,10 @@
                             Python adaptation of the Hq2x filter demo program by Maxim Stepin <a href="http://spacy51.sp.funpic.de/hq_filters/hq2x.html">http://spacy51.sp.funpic.de/hq_filters/hq2x.html</a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Jpeg decoder
                     </td>
                     <td>
@@ -290,10 +253,10 @@
                             A JPEG decoding program by Tong Lin <a href="http://www.cis.pku.edu.cn/faculty/vision/lintong/default.htm">http://www.cis.pku.edu.cn/faculty/vision/lintong/default.htm </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Kanoodle puzzle
                     </td>
                     <td>
@@ -303,10 +266,10 @@
                             </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Lempel-Ziv compression
                     </td>
                     <td>
@@ -316,10 +279,10 @@
                             </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Linear algebra
                     </td>
                     <td>
@@ -327,10 +290,10 @@
                             A program that uses various linear algebra operations by Mladen Bestvina
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Loop nodes
                     </td>
                     <td>
@@ -338,10 +301,10 @@
                             A program that performs loop recognition in a node graph by Leonardo Maffi <a href="http://www.fantascienza.net/leonardo/js/index.html">http://www.fantascienza.net/leonardo/js/index.html </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Mandelbrot
                     </td>
                     <td>
@@ -350,10 +313,10 @@
                             </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Mastermind
                     </td>
                     <td>
@@ -361,10 +324,10 @@
                             An implementation of the Mastermind game, by Sean McCarthy
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                    <td></td>
+###                    <td></td>
+###                </tr>
+###                <tr>
                     <td>Mastermind2
                     </td>
                     <td>
@@ -372,10 +335,10 @@
                             Another implementation of the Mastermind game by Leonardo Maffi <a href="http://code.activestate.com/recipes/496907/">http://code.activestate.com/recipes/496907/ </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Maze solver
                     </td>
                     <td>
@@ -383,10 +346,10 @@
                             A random maze generator/solver by ActiveState: <a href="http://code.activestate.com/recipes/496884/">http://code.activestate.com/recipes/496884/ </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Minimal global illumination renderer
                     </td>
                     <td>
@@ -396,10 +359,10 @@
                             </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Neural network
                     </td>
                     <td>
@@ -408,10 +371,10 @@
                             <a href="http://arctrix.com/nas/python/">http://arctrix.com/nas/python/ </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Othello game
                     </td>
                     <td>
@@ -421,10 +384,10 @@
                             </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Path tracer
                     </td>
                     <td>
@@ -434,10 +397,10 @@
                             of Jonas Wagner (<a href="http://29a.ch/">http://29a.ch/</a> )
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Primes by sieve of Atkin
                     </td>
                     <td>
@@ -446,10 +409,10 @@
                             limit by using the sieve of Atkin. Its author is Steve Krenzel <a href="https://github.com/stevekrenzel">https://github.com/stevekrenzel</a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Probabilistic linear context-free rewriting systems parser for natural language
                     </td>
                     <td>
@@ -459,10 +422,10 @@
                             strings instead of strings. Its author is Andreas van Cranenburgh <a href="http://staff.science.uva.nl/~acranenb/">http://staff.science.uva.nl/~acranenb/</a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Ray Tracer
                     </td>
                     <td>
@@ -471,10 +434,10 @@
                             </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>RGB Converter
                     </td>
                     <td>
@@ -482,10 +445,10 @@
                             Conversion functions between RGB and other color systems
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Richards task management
                     </td>
                     <td>
@@ -494,10 +457,10 @@
                             originally written by Dr. Martin Richards
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>RSync
                     </td>
                     <td>
@@ -507,10 +470,10 @@
                             1996. <a href="http://rsync.samba.org/">http://rsync.samba.org/</a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Rubik solver
                     </td>
                     <td>
@@ -518,10 +481,10 @@
                             This program implements a Rubik cube solver algorithm <a href="http://pastebin.com/KwGMujyB">http://pastebin.com/KwGMujyB </a>. It was adapted by Mark Dufour <a href="https://sites.google.com/site/markdufour/home">https://sites.google.com/site/markdufour/home</a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Rubik solver 2
                     </td>
                     <td>
@@ -530,10 +493,10 @@
                             on C++ by Stefan Pochmann's but translated to Python by Mark Dufour <a href="https://sites.google.com/site/markdufour/home">https://sites.google.com/site/markdufour/home </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Satisfiability solver
                     </td>
                     <td>
@@ -541,10 +504,10 @@
                             This program implements a satisfiability solver. Its author is Mark Dufour <a href="https://sites.google.com/site/markdufour/home">https://sites.google.com/site/markdufour/home </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>SHA
                     </td>
                     <td>
@@ -553,10 +516,10 @@
                             L. Creighton <a href="https://seattle.poly.edu/svn/seattle/trunk/seattlelib/sha.repy">https://seattle.poly.edu/svn/seattle/trunk/seattlelib/sha.repy </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Simple mandelbrot
                     </td>
                     <td>
@@ -564,10 +527,10 @@
                             This is an implementation of the Mandelbrot fractal by Daniel Rosengren <a href="http://www.timestretch.com/article/mandelbrot_fractal_benchmark">http://www.timestretch.com/article/mandelbrot_fractal_benchmark </a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Sokoban
                     </td>
                     <td>
@@ -575,10 +538,10 @@
                             An implementation of the Sokoban game
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Solitaire encryption
                     </td>
                     <td>
@@ -587,10 +550,10 @@
                             Dell'Aquila. <a href="https://www.schneier.com/">https://www.schneier.com/</a>
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Sudoku solvers
                     </td>
                     <td>
@@ -608,10 +571,10 @@
                             </li>
                         </ul>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Tic Tac Toe
                     </td>
                     <td>
@@ -619,10 +582,10 @@
                             An implementation of the Tic Tac Toe game by Peter Goodspeed
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-                <tr>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###                <tr>
                     <td>Voronoi
                     </td>
                     <td>
@@ -633,19 +596,21 @@
                             to any other. The regions are called Voronoi cells.
                         </p>
                     </td>
-                    <td></td>
-                    <td></td>
-                </tr>
-            </tbody></table>
+###                       <td></td>
+###                       <td></td>
+###                </tr>
+###               </tbody>
+###   </table>
 
-            <h3><a id="Numpy">Large Scale Applications</a></h3>
-            <p>
-                The final group of tests uses different numpy features to check if code generation of type-inference
-                programs works well when integrating this library new functions and types. To do that, we used a
-                collection of code fragments using these features from the official Numpy documentation, that
-                presents code snippets from real applications using these features.
-            </p>
 
-        </div>
+###            <h3><a id="Numpy">Large Scale Applications</a></h3>
+
+<p>
+The final group of tests uses different numpy features to check if code generation of type-inference
+programs works well when integrating this library new functions and types. To do that, we used a
+collection of code fragments using these features from the official Numpy documentation, that
+presents code snippets from real applications using these features.
+</p>
+
 </body>
 </html>
